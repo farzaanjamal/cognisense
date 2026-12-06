@@ -64,7 +64,7 @@ fun testConfig() {
         T.throws("json rejects $bad") { Json.parse(bad) }
 
     // shipped config
-    T.check("config version", cfg.configVersion == "0.3")
+    T.check("config version", cfg.configVersion == "0.3.1")
     T.check("config sha256 is 64 hex", cfg.sha256.length == 64 && cfg.sha256.all { it in "0123456789abcdef" })
     T.check("config hash stable", BatteryConfig.parse(CONFIG_FILE.readBytes()).sha256 == cfg.sha256)
     T.check("pool has 10 tasks", cfg.pool.size == 10)

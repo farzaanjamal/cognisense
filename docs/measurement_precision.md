@@ -32,14 +32,14 @@ measured RT = true RT + C + e
 | Stage | What happens | Effect |
 |---|---|---|
 | Frame callback | The app decides frame content in a `Choreographer` callback; `frameTimeNanos` is the vsync timestamp at which work on this frame began | This is the onset timestamp the demo logs |
-| Rendering and composition | The app draws; the system compositor combines layers | Typically adds one or more frames of delay; depends on buffering depth [VERIFY typical values] |
+| Rendering and composition | The app draws; the system compositor combines layers | Adds delay that depends on the device's buffering depth; not yet measured for any target device |
 | Panel scan-out | The panel is refreshed line by line, top to bottom of its native orientation | A stimulus at screen centre appears part of a frame later than one at the scan-start edge. **This matters for the onset marker (§5.2).** |
 | Pixel response | Liquid-crystal pixels take milliseconds to change; OLED pixels are faster | Adds to C; differs between panel technologies |
-| Brightness control | Many OLED panels dim by pulse-width modulation at low brightness [VERIFY] | Light output flickers; invisible to most viewers but visible to a photodiode |
+| Brightness control | Some panels dim by flickering their light output (pulse-width modulation) | Whether a target device does this is to be checked with the photodiode |
 
 Frame quantisation: onset can only occur on a vsync. If the intended onset time is uniformly distributed within a frame, quantisation error has SD = period/√12 — 4.8 ms at 60 Hz, 2.4 ms at 120 Hz. The engine removes most of this for scheduled events by targeting the nearest frame and logging the frame it actually used. What remains is the stimulus duration: the displayed duration is always a whole number of frames, and that number is logged per trial.
 
-Variable refresh rate: many current phones switch between 60, 90 and 120 Hz adaptively. If the rate changes mid-session, frame durations change. The app will request a fixed refresh rate for task screens [VERIFY the API behaviour on target devices] and log both the nominal rate and the rate measured from frame intervals.
+Variable refresh rate: many current phones switch between 60, 90 and 120 Hz adaptively. If the rate changes mid-session, frame durations change. The app requests a fixed refresh rate for task screens (whether a device honours the request is checked by logging the measured rate) and logs both the nominal rate and the rate measured from frame intervals.
 
 Dropped frames: if the app misses a vsync (heavy load, thermal throttling, background activity), a frame is shown for longer than intended. The engine detects gaps longer than 1.5 frame periods, counts the missed frames per trial, and flags them.
 
@@ -58,7 +58,7 @@ Contact detection also depends on contact area and pressure, finger moisture, an
 
 ### 2.3 Clock domains
 
-`Choreographer` frame times use the `System.nanoTime()` base; `MotionEvent` times use the `SystemClock.uptimeMillis()` base. On Android both are expected to derive from `CLOCK_MONOTONIC` [VERIFY on each target device]. The app will check this at every session start by reading both clocks back-to-back and logging the difference (`clock_check_ns`). A difference of more than 1 ms would invalidate software RTs on that device, and the session would be flagged.
+`Choreographer` frame times use the `System.nanoTime()` base; `MotionEvent` times use the `SystemClock.uptimeMillis()` base. On Android both are expected to derive from `CLOCK_MONOTONIC`; because this is an expectation, not a guarantee, the app checks it at every session start by reading both clocks back-to-back and logging the difference (`clock_check_ns`). A difference of more than 1 ms would invalidate software RTs on that device, and the session would be flagged.
 
 ### 2.4 Published magnitudes, for context only
 
@@ -123,7 +123,7 @@ RT is computed on the microcontroller, and Bluetooth only carries the finished n
 2. **Marker position and scan-out.** A corner marker and a centred stimulus are scanned out at different times within a frame. Options: place the marker at the same scan position as the stimulus, or measure the corner-to-centre offset once per device model and correct for it.
 3. **The marker is a visible cue.** A patch that flashes with every stimulus is a peripheral alerting signal, which would change the task. During any session with children, the photodiode housing must cover the marker completely. It is disabled by default in field mode.
 4. **OLED brightness flicker.** Calibration should run at high fixed brightness, and firmware should use a threshold with hysteresis rather than a single level.
-5. **Remaining hardware error.** Photodiode rise time, comparator threshold setting, button bounce (handled by taking the first edge and ignoring a refractory period) and interrupt latency. All are expected to be small relative to C [VERIFY by bench test].
+5. **Remaining hardware error.** Photodiode rise time, comparator threshold setting, button bounce (handled by taking the first edge and ignoring a refractory period) and interrupt latency. All are expected to be small relative to C; this is to be confirmed by bench test.
 
 ## 6. Planned characterisation of the demo with high-frame-rate video (PLANNED)
 
@@ -131,7 +131,7 @@ RT is computed on the microcontroller, and Bluetooth only carries the finished n
 
 **Procedure (draft).**
 
-1. Mount a second phone recording slow-motion video (240 fps on many recent mid-range phones [VERIFY]) so that the test device's stimulus area and the tapping finger are both in frame.
+1. Mount a second phone recording slow-motion video (at the highest frame rate the recording phone offers) so that the test device's stimulus area and the tapping finger are both in frame.
 2. Run the simple RT task with logging on.
 3. For each trial, two raters independently mark the video frame of stimulus appearance and the frame of finger contact; disagreements are resolved by a third look.
 4. Video RT = (contact frame − appearance frame) × 4.17 ms. Compare with the logged software RT.
@@ -173,7 +173,7 @@ The browser preview (`browser/`) runs the same task logic as the app, verified b
 
 **Onset.** `requestAnimationFrame` timestamps mark when the browser started preparing a frame, not when light left the screen. Browser compositing adds latency that varies by browser, operating system and power state.
 
-**Response.** `event.timeStamp` resolution is deliberately coarsened in some browsers for security reasons [VERIFY current values per browser]. Touch events may be coalesced or delayed by gesture handling.
+**Response.** `event.timeStamp` resolution may be coarsened by the browser. Touch events may be coalesced or delayed by gesture handling.
 
 **Control.** A web page cannot:
 - fix screen brightness;

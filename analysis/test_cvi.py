@@ -15,7 +15,8 @@ def write_csv(text: str) -> str:
 
 
 class TestFormulas(unittest.TestCase):
-    # Worked values as tabulated in Polit, Beck & Owen (2007) [VERIFY table]:
+    # Worked values from the modified kappa of Polit, Beck & Owen (2007):
+    # Pc = C(N, A) * 0.5^N and kappa* = (I-CVI - Pc) / (1 - Pc).
     # (N experts, A agreeing) -> (I-CVI, Pc, kappa*) rounded to 2-3 dp.
     CASES = [
         (3, 3, 1.00, 0.125, 1.00),

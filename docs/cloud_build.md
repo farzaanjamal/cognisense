@@ -34,7 +34,7 @@ You do not need Android Studio or a powerful computer. GitHub builds the app on 
 | Check | What it proves |
 |---|---|
 | Core tests | The task logic, config, sequences and scoring behave as specified (simulation) |
-| Content-validity script tests | `analysis/cvi.py` computes the published worked values |
+| Content-validity script tests | `analysis/cvi.py` reproduces worked values from the modified-kappa formula of Polit, Beck & Owen (2007) and applies the Protocol 1 decision bands |
 | Browser preview rebuild | The committed preview was built from the current code and config |
 | Browser end-to-end test | All five tasks run to completion in Chrome; no network requests; no errors |
 | Android build, both variants | The app compiles and packages with the real Android tools |

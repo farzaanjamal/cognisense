@@ -73,7 +73,7 @@ object Stats {
     }
 
     /**
-     * d' with the log-linear correction (Hautus, 1995 [VERIFY]):
+     * d' with the log-linear correction (Hautus, 1995, doi:10.3758/BF03203619):
      * H = (hits + 0.5) / (nSignal + 1), FA = (falseAlarms + 0.5) / (nNoise + 1).
      */
     fun dPrime(hits: Int, nSignal: Int, falseAlarms: Int, nNoise: Int): Double? {

@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; font-src data:; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="cognisense-sources" content="5eeb9a891956ab2e396d5572c257ecb08509e90e4b1b1b7c4a68782b659c5603">
+<meta name="cognisense-sources" content="b2d4350c6f3a25cdc544eb88fe7a42002b4dd5f88b2fda1ad8458c7188b21cb0">
 <link rel="icon" href="data:,">
 <title>Cognisense: research prototype demo</title>
 <style>
@@ -236,7 +236,7 @@ body.tasking { overflow: hidden; overscroll-behavior: none; background: #808080;
 <div id="app"></div>
 <script type="application/json" id="cfg-tasks">{
   "schema": "cognisense.tasks",
-  "config_version": "0.3",
+  "config_version": "0.3.1",
   "note": "Single source of truth for task parameters. Read by the Android app (and the browser preview, when built). Every value is a PROPOSED parameter pending expert review and piloting (docs/task_specifications.md). Rules in config/README.md: changing any value of a task requires bumping that task's version; every session records config_version and the SHA-256 of this file.",
   "common": {
     "anticipation_ms": 150,
@@ -309,7 +309,7 @@ body.tasking { overflow: hidden; overscroll-behavior: none; background: #808080;
       "echo_rgb": [255, 255, 255],
       "cue_frame_dp": 6,
       "cue_frame_rgb": [0, 0, 0],
-      "note": "Adapted irregular 9-square layout, normalised to the board (x, y in 0-1). NOT the original Corsi coordinates [VERIFY against Kessels et al. 2000 if equivalence to the standard layout is wanted].",
+      "note": "Adapted irregular 9-square layout, normalised to the board (x, y in 0-1). NOT the original Corsi coordinates.",
       "positions": [[0.1, 0.18], [0.42, 0.12], [0.8, 0.2], [0.24, 0.5], [0.58, 0.44], [0.9, 0.56], [0.08, 0.84], [0.44, 0.8], [0.74, 0.88]]
     },
     "trp_circle": {
@@ -12551,7 +12551,7 @@ if (typeof String.prototype.startsWith === 'undefined') {
     var latencies = destination_1;
     var tmp = new Metric('span', span, 'items', TimingClass_A_getInstance(), valid.get_size_woubt6_k$(), 'longest length with >= 1 correct; 0 if none');
     var tmp_0 = new Metric('total_correct', correct.get_size_woubt6_k$(), 'trials', TimingClass_A_getInstance(), valid.get_size_woubt6_k$());
-    var tmp_1 = new Metric('product_score', imul(span, correct.get_size_woubt6_k$()), 'span x total correct', TimingClass_A_getInstance(), valid.get_size_woubt6_k$(), 'Kessels et al. (2000) [VERIFY]');
+    var tmp_1 = new Metric('product_score', imul(span, correct.get_size_woubt6_k$()), 'span x total correct', TimingClass_A_getInstance(), valid.get_size_woubt6_k$(), 'Kessels et al. (2000)');
     var tmp_2 = new Metric('trials_administered', valid.get_size_woubt6_k$(), 'trials', TimingClass_A_getInstance(), valid.get_size_woubt6_k$());
     var tmp$ret$13;
     $l$block_0: {
@@ -15352,7 +15352,6 @@ if (typeof String.prototype.startsWith === 'undefined') {
   // ------------------------------------------------------------------ visitor-facing copy (English; the demo shell only)
   // Participant-facing text (task names, instructions, keyboard hints) stays in config/strings.json with its Urdu drafts.
   // Links appear only once they are set (when the repository and paper are public).
-  // TODO: set paper to the preprint link once it is posted (an empty link is hidden).
   const LINKS = { paper: '', code: 'https://github.com/farzaanjamal/cognisense', feedback: 'https://github.com/farzaanjamal/cognisense/issues' };
   const REDUCED = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const GUIDED = CFG.core_battery_order.map((code) => CFG.pool.find((p) => p.code === code));

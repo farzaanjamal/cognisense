@@ -1,6 +1,6 @@
 {
   "schema": "cognisense.tasks",
-  "config_version": "0.3",
+  "config_version": "0.3.1",
   "note": "Single source of truth for task parameters. Read by the Android app (and the browser preview, when built). Every value is a PROPOSED parameter pending expert review and piloting (docs/task_specifications.md). Rules in config/README.md: changing any value of a task requires bumping that task's version; every session records config_version and the SHA-256 of this file.",
   "common": {
     "anticipation_ms": 150,
@@ -73,7 +73,7 @@
       "echo_rgb": [255, 255, 255],
       "cue_frame_dp": 6,
       "cue_frame_rgb": [0, 0, 0],
-      "note": "Adapted irregular 9-square layout, normalised to the board (x, y in 0-1). NOT the original Corsi coordinates [VERIFY against Kessels et al. 2000 if equivalence to the standard layout is wanted].",
+      "note": "Adapted irregular 9-square layout, normalised to the board (x, y in 0-1). NOT the original Corsi coordinates.",
       "positions": [[0.1, 0.18], [0.42, 0.12], [0.8, 0.2], [0.24, 0.5], [0.58, 0.44], [0.9, 0.56], [0.08, 0.84], [0.44, 0.8], [0.74, 0.88]]
     },
     "trp_circle": {
