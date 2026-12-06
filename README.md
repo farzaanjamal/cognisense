@@ -12,8 +12,6 @@
 
 The demo runs shortened versions of the tasks and is timed by your browser. It shows what Cognisense does and records; it is not a measurement.
 
-**Demo video:** TODO: add the link once the video is posted.
-
 ## Why it exists
 
 Specialist assessment for attention and executive-function difficulties is scarce in Pakistan, which has about 0.19 psychiatrists per 100,000 people. Computerised cognitive tasks could add objective information where specialist time is scarce. However, the low-cost Android phones available in these settings add tens of milliseconds of device-specific timing error, and that error distorts some measurements and not others.
@@ -66,8 +64,6 @@ Expert review method, fixed in advance: [`docs/protocol1_expert_review.md`](docs
 
 A research paper describes the design, the software verification and a **Monte Carlo study of timing error** (500 replicates × 200 simulated children, device offsets of 35–140 ms from published measurements).
 
-**Paper:** TODO: add the preprint link once it is posted.
-
 Main findings of the simulation:
 
 - **Robust across devices:** commission rate (agreement r ≥ .995) and the Flanker interference cost (r = .976 under plausible jitter).
@@ -88,11 +84,11 @@ Reproduce it with `python analysis/timing_simulation.py`; the outputs used in th
 | Web demo (guided five-task flow, results visualisations) | IMPLEMENTED | End-to-end tests of every task and the guided flow in headless Chrome; zero network requests; no errors |
 | Shared configuration with SHA-256 per session | IMPLEMENTED | Loader and validation tests |
 | Timing-error simulation study | IMPLEMENTED | 7 unit tests; results reproducible from a fixed seed |
-| Content-validity analysis (`analysis/cvi.py`) | IMPLEMENTED | 13 tests, including published worked values and the Protocol 1 decision bands |
+| Content-validity analysis (`analysis/cvi.py`) | IMPLEMENTED | 13 tests, including worked values from the modified-kappa formula of Polit, Beck & Owen (2007) and the Protocol 1 decision bands |
 | Android app (Expert Review, Session with first/retest sessions, Dashboard) | Builds in the cloud build (both variants; no permissions requested). **Runs on one phone** (Samsung Galaxy A15, Android 16): adult self-test, all five tasks ran with no problems | GitHub Actions build; one adult self-test, [`docs/device_tests.md`](docs/device_tests.md). Shows the app works on that phone; says nothing about timing accuracy or children |
 | Hardware timing unit (ESP32 + photodiode), motion sensing | DESIGNED | Interfaces only |
 | Urdu interface text | Draft, unvalidated | Needs forward and back translation |
-| Expert content review | Invitations sent to several psychology professors; ratings received; analysis pending | [`docs/protocol1_expert_review.md`](docs/protocol1_expert_review.md), including its Deviations section. No ratings, names or comments are in the repository |
+| Expert content review | Ratings received from 3 independent reviewers (psychologists, who reviewed the live web demo); analysis pending | [`docs/protocol1_expert_review.md`](docs/protocol1_expert_review.md), including its Deviations section. No ratings, names or comments are in the repository |
 | Device timing study (slow-motion video) | PLANNED | Measures phones only; no participants |
 | Child pilot | PLANNED | Requires a supervising academic, a supervising psychologist and ethics approval |
 
@@ -155,16 +151,7 @@ No Android Studio? [`docs/cloud_build.md`](docs/cloud_build.md) explains how Git
 
 ## Authorship and contributions
 
-**Cognisense is Farzaan Jamal Khan's work.** He did the substantial intellectual work behind it:
-
-- **The idea:** an assessment platform that could work for children in Pakistan.
-- **The research question:** can low-cost phones deliver cognitive tasks, and which measurements survive the phones' timing error?
-- **The logic of how the system works:** what to measure in children, why device timing matters, and how each measurement should be treated.
-- **The choice of tasks, and every design decision.**
-
-He directed the development from start to finish, reviewed the results at each stage, and decided every change.
-
-The code, the simulation code and the first drafts of the documentation and paper were written with an AI system (Claude, Anthropic), following his direction and design. He reviewed them and is responsible for every claim, number and citation. This is stated because universities and journals require AI assistance with code and writing to be disclosed.
+Cognisense is Farzaan Jamal Khan's project. He conceived it, defined the research question and the logic of the system, chose the tasks and made every design decision. The code and first drafts of the documentation were written with AI assistance (Claude, Anthropic) under his direction and reviewed by him.
 
 ## Contact
 

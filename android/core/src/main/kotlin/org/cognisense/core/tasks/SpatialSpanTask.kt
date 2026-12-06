@@ -139,7 +139,7 @@ class SpatialSpanTask(val config: SpanConfig) : TaskDefinition {
             Metric("span", span.toDouble(), "items", TimingClass.A, valid.size, "longest length with >= 1 correct; 0 if none"),
             Metric("total_correct", correct.size.toDouble(), "trials", TimingClass.A, valid.size),
             Metric("product_score", (span * correct.size).toDouble(), "span x total correct", TimingClass.A, valid.size,
-                "Kessels et al. (2000) [VERIFY]"),
+                "Kessels et al. (2000)"),
             Metric("trials_administered", valid.size.toDouble(), "trials", TimingClass.A, valid.size),
             Metric("omissions", valid.count { it.outcome == Outcome.OMISSION }.toDouble(), "count", TimingClass.A, valid.size,
                 "recall timed out"),

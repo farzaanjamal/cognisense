@@ -2,7 +2,7 @@
 
 **Status:** fixed on 7 October 2026, **before any invitation was sent or any rating collected**. The repository commit that adds this file timestamps it. Any later change is listed under "Deviations" in section 10, with its reason.
 
-**Investigator:** Farzaan Jamal Khan. **Supervisor:** [name and institution, once confirmed].
+**Investigator:** Farzaan Jamal Khan. **Supervisor:** Not yet appointed.
 
 > Cognisense is a research prototype that records performance on computerised cognitive tasks; it does not diagnose, detect or identify ADHD or any other condition, has not been validated for screening, and its output must not be used to make decisions about any individual child.
 
@@ -90,6 +90,6 @@ Any change after the first invitation is listed here with its date and reason.
 
 ## References
 
-- Lynn, M. R. (1986). Determination and quantification of content validity. *Nursing Research, 35*(6), 382–385.
+- Lynn, M. R. (1986). Determination and quantification of content validity. *Nursing Research, 35*(6), 382–386.
 - Polit, D. F., & Beck, C. T. (2006). The content validity index: Are you sure you know what's being reported? Critique and recommendations. *Research in Nursing & Health, 29*(5), 489–497.
 - Polit, D. F., Beck, C. T., & Owen, S. V. (2007). Is the CVI an acceptable indicator of content validity? Appraisal and recommendations. *Research in Nursing & Health, 30*(4), 459–467.

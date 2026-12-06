@@ -11,7 +11,7 @@ authors:
   - given-names: "Farzaan Jamal"
     family-names: "Khan"
     email: "farzaanjamal2009@gmail.com"
-version: "0.6.2-dev"
+version: "0.6.3-dev"
 license: MIT
 repository-code: "https://github.com/farzaanjamal/cognisense"
 url: "https://farzaanjamal.github.io/cognisense/"

@@ -17,7 +17,6 @@ A smoke test checks that the app installs, runs every task, and records and expo
 
 | Item | Result |
 |---|---|
-| Date | TODO: date of the test |
 | App build | The app reported version `0.1.0-dev`. Its version name had not been updated since the start of the project; it was fixed in 0.6.1-dev. |
 | Tester | Farzaan Jamal Khan (adult self-test; no other participants) |
 | Device model | Samsung Galaxy A15 |
@@ -32,4 +31,5 @@ A smoke test checks that the app installs, runs every task, and records and expo
 **Notes**
 
 1. The dashboard's "touch timestamp resolution" field is not a measurement. It is a label the app sets from the Android version: "ns" on Android 14 (API 34) and later, where Android provides touch times in nanoseconds, and "ms" on earlier versions. It describes the units Android reports touch times in, not how precise those times are.
-2. The values in the table were read from the app's dashboard by the tester and are recorded as reported, except the panel's 90 Hz rating, which is the manufacturer's specification. No session data from this test is committed to the repository.
+2. The date of the test was not recorded.
+3. The values in the table were read from the app's dashboard by the tester and are recorded as reported, except the panel's 90 Hz rating, which is the manufacturer's specification. No session data from this test is committed to the repository.

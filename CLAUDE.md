@@ -24,18 +24,19 @@ Farzaan did the substantial intellectual work: the idea, the research question, 
 7. **Task stage integrity** (web demo): nothing on the task stage is animated by CSS, stimuli appear in a single frame, and no feedback, sound or timer appears during scored trials.
 8. **Protocol 1 is fixed** (`docs/protocol1_expert_review.md`). Do not change `analysis/cvi.py` decision bands. Any deviation is recorded in the protocol's "Deviations" section with a date and reason.
 
-## Current state (19 October 2026)
+## Current state (6 December 2026)
 
-- **Software 0.6.2-dev, task config 0.3.** All 221 core checks, the app's 3 storage round-trip unit tests, 13 + 7 analysis tests and the browser end-to-end tests pass. GitHub (`farzaanjamal/cognisense`) `main` holds 0.6.1-dev (merged 19 October); 0.6.2-dev is on a pull request.
-- **The Android app runs on one phone:** Samsung Galaxy A15, Android 16, adult self-test by Farzaan; all five tasks ran with no problems (`docs/device_tests.md`, matching the paper's device-run section). This shows the app works on that phone; it says nothing about timing accuracy or about children. The test date is still TODO in that file.
+- **Software 0.6.3-dev, task config 0.3.1.** Config 0.3.1 has the same task values as 0.3 (the version the expert reviewers rated); only a note changed. All 221 core checks, the app's 3 storage round-trip unit tests, 13 + 7 analysis tests and the browser end-to-end tests pass. GitHub (`farzaanjamal/cognisense`) `main` holds 0.6.2-dev; 0.6.3-dev is on a pull request.
+- **The Android app runs on one phone:** Samsung Galaxy A15, Android 16, adult self-test by Farzaan; all five tasks ran with no problems (`docs/device_tests.md`, matching the paper's device-run section). This shows the app works on that phone; it says nothing about timing accuracy or about children. The test date was not recorded.
 - **GitHub Pages is enabled;** the "pages" workflow publishes the web demo whenever `browser/dist/` changes on `main`.
 - **Protocol 1 has one deviation** (18 October 2026): a reviewer who is Farzaan's parent is excluded from the content validity indices, and close personal relations do not count toward the minimum of 6 reviewers.
 - **Release workflow:** on a `v*` tag without the signing secrets, the signed-APK job skips with a notice instead of failing. No tag or release exists yet; Farzaan decides on Zenodo first.
-- **Expert review:** invitations were sent to several psychology professors; ratings have been received; the analysis is pending. Ratings, reviewer names and comments are never committed to the repository.
+- **Expert review:** expert ratings have been received from 3 independent reviewers (psychologists, who reviewed the live web demo); the analysis is pending. Ratings, reviewer names and comments are never committed to the repository. Protocol 1's supervisor line reads "Not yet appointed."
 - **Contact:** farzaanjamal2009@gmail.com (README, CITATION.cff).
-- **Still TODO:** demo video link (README), paper link (README and `LINKS.paper` in `browser/web/app.js`).
+- **Citations:** every paper citation is verified. The repository's [VERIFY] markers were resolved against Crossref in December 2026, and claims that could not be confirmed were removed.
+- **Not yet added:** demo video link and paper link (no visible placeholders; the web demo hides an empty `LINKS.paper`).
 - **Documents kept on claude.ai** (export them into the repository when possible: the paper into `paper/`, the others into `docs/expert-review/`; both folders are still empty):
-  - the research paper (preprint v0.5; 8 [VERIFY] markers left);
+  - the research paper (preprint v0.5; every citation verified);
   - the expert-review task booklet, rating form, and information and consent sheet;
   - the one-page summary.
 

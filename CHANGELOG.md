@@ -2,6 +2,56 @@
 
 Format: Keep a Changelog. Versions: semantic, `-dev` until the first tagged release.
 
+## [0.6.3-dev] — 2026-12-06 (config 0.3.1)
+Preparation for university reviewers. No task logic, task value or result changed.
+
+### Changed
+- **Citations verified.** Every [VERIFY] marker in the docs, code comments, config notes, `hardware/README.md` and `examples/` was resolved.
+  - **Checked against Crossref:** all 28 references carrying a marker were found. Each is now completed with issue and DOI (`docs/task_specifications.md` section 9, `analysis/cvi.py`, code comments), and its marker removed.
+  - **Corrections from the Crossref records:**
+    - Smith et al. (2002): the third author is Warner Rogers, J.
+    - Lynn (1986): pages 382–386, not 382–385 (also in Protocol 1's reference list; the method is unchanged).
+    - Paap et al. (2020) and Soto et al. (2020): full author lists, volume and pages.
+    - Kofler et al. (2019): published online in 2018.
+- **Claims removed because their source could not be confirmed:**
+  - `docs/task_specifications.md`:
+    - floor risk at 2-back for age 8 (T7, twice);
+    - spatial n-back versions being less studied;
+    - the 30-trial minimum for ex-Gaussian fitting;
+    - visual and auditory stop signals giving different SSRTs;
+    - the SSRT exclusion thresholds matching Verbruggen et al. (2019) (the thresholds themselves remain as proposed parameters);
+    - the consensus recommendation on the number of stop trials;
+    - child normative data existing for paper Corsi administrations;
+    - the Okabe & Ito colour-universal-design source for the task-switching colours (the publisher's page could not be reached);
+    - switch-cost reliability limited by its difference-score form;
+    - hypothetical and real rewards differing in children;
+    - poor reliability of Attention Network Test scores;
+    - a placeholder for child Go/No-Go test–retest data.
+  - `docs/measurement_precision.md`:
+    - "typically one or more frames" of compositor delay;
+    - "many OLED panels" dimming by pulse-width modulation;
+    - 240 fps slow-motion video on many mid-range phones;
+    - browsers coarsening event timestamps "for security reasons".
+
+    These are now stated as checks still to be made.
+  - `hardware/README.md`:
+    - ankle-worn IMUs being less studied in task settings;
+    - QbTest recording head movement (the publisher's page could not be reached);
+    - the MPU-6050 note.
+  - `analysis/test_cvi.py`: the comment no longer says the values are "as tabulated in" Polit, Beck & Owen (2007). They are computed from that paper's modified-kappa formula, which was checked for all four cases. The README and `docs/cloud_build.md` no longer call them "published worked values".
+- **Config 0.3.1:** the spatial-span board note in `config/tasks.json` lost its [VERIFY] bracket. The note's wording otherwise, and every task value, are unchanged from config 0.3 (the version the expert reviewers rated), but the file's SHA-256 changed, so `config_version` is bumped as `config/README.md` requires.
+- **Examples:** `examples/` re-recorded, because the product-score note and the config version and hash in every session changed.
+- **README:**
+  - The "Authorship and contributions" section is now one paragraph.
+  - The TODO lines for the demo video and paper were removed; the matching TODO comment in `browser/web/app.js` too (an empty link is hidden).
+  - The expert review row says ratings were received from 3 independent reviewers (psychologists, who reviewed the live web demo); the analysis is pending.
+- **`docs/device_tests.md`:** the test date was not recorded; the date row is removed.
+- **Protocol 1:** the supervisor line reads "Not yet appointed."
+- App version 0.6.3-dev.
+
+### Removed
+- `docs/archive_build_plan_superseded.md` (an abandoned early plan), and the link to it in `hardware/README.md`.
+
 ## [0.6.2-dev] — 2026-10-19 (config 0.3, unchanged)
 ### Added
 - **Storage round-trip test** (`android/app/src/test/.../CodecRoundTripTest.kt`): a JVM unit test in the app module, run by the cloud build (`:app:testStandardDebugUnitTest`). It covers:

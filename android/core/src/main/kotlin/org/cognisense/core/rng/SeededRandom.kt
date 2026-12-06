@@ -1,7 +1,8 @@
 package org.cognisense.core.rng
 
 /**
- * Deterministic pseudo-random generator: SplitMix64 (Steele, Lea & Flood, 2014 [VERIFY]).
+ * Deterministic pseudo-random generator: SplitMix64 (Steele, Lea & Flood, 2014,
+ * "Fast splittable pseudorandom number generators", OOPSLA 2014, doi:10.1145/2714064.2660195).
  *
  * STATUS: IMPLEMENTED (tested against an independent Python implementation).
  *

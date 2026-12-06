@@ -32,11 +32,11 @@ Constraints already identified:
 | Option | For | Against |
 |---|---|---|
 | Waist-worn IMU | Common actigraphy site; unobtrusive | Misses limb fidgeting |
-| Ankle-worn IMU | Captures leg movement while seated | Less studied in task settings [VERIFY] |
-| Headband IMU | Head movement is what the camera-based QbTest records [VERIFY] | Most noticeable to the child; may alter behaviour |
+| Ankle-worn IMU | Captures leg movement while seated | — |
+| Headband IMU | Captures head movement | Most noticeable to the child; may alter behaviour |
 | Seat pressure (force-sensitive resistors) | Nothing worn by the child | Indirect; depends on chair and posture |
 
-**Proposed component:** a 6-axis IMU (accelerometer + gyroscope) on an ESP32, sampling at about 50 Hz, stored on the device and transferred after the session. The specific IMU model is to be chosen for availability in Pakistan [VERIFY: common low-cost modules include MPU-6050-class boards, whose supply may be clones].
+**Proposed component:** a 6-axis IMU (accelerometer + gyroscope) on an ESP32, sampling at about 50 Hz, stored on the device and transferred after the session. The specific IMU model is to be chosen for availability in Pakistan.
 
 **Safety for a wearable on a child:** fully enclosed, no exposed wiring, a protected battery pack, smooth edges, and it is never worn without parental consent and child assent.
 
@@ -51,4 +51,4 @@ Constraints already identified:
 | H4 | IMU unit prototype; placement decided after expert review | Panel feedback |
 | H5 | Use with children | Ethics approval (Protocol 2 or an amendment) |
 
-For parts and approximate PKR costs, see the bill of materials in `docs/archive_build_plan_superseded.md`. Note that the earlier plan advised against buying an IMU; the current brief makes motion sensing part of the design, so an IMU module is added for H4.
+Motion sensing is part of the design, so an IMU module is added for H4.

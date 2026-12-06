@@ -49,13 +49,15 @@ USAGE
 Outputs results/item_level.csv, results/scale_level.csv, results/report.md.
 Standard library only; Python 3.8+.
 
-REFERENCES [VERIFY all before quoting]
+REFERENCES (checked against Crossref, December 2026)
   Lynn, M. R. (1986). Determination and quantification of content validity.
-    Nursing Research, 35(6), 382-385.
+    Nursing Research, 35(6), 382-386. doi:10.1097/00006199-198611000-00017
   Polit, D. F., & Beck, C. T. (2006). The content validity index: Are you sure
-    you know what's being reported? Research in Nursing & Health, 29, 489-497.
+    you know what's being reported? Critique and recommendations.
+    Research in Nursing & Health, 29(5), 489-497. doi:10.1002/nur.20147
   Polit, D. F., Beck, C. T., & Owen, S. V. (2007). Is the CVI an acceptable
-    indicator of content validity? Research in Nursing & Health, 30, 459-467.
+    indicator of content validity? Appraisal and recommendations.
+    Research in Nursing & Health, 30(4), 459-467. doi:10.1002/nur.20199
 """
 
 from __future__ import annotations
@@ -131,7 +133,7 @@ def kappa_label(k: float) -> str:
 
 
 def meets_lynn(n: int, i_cvi: float) -> bool:
-    """Lynn (1986) criterion as summarised by Polit & Beck (2006) [VERIFY].
+    """Lynn (1986) criterion as summarised by Polit & Beck (2006).
 
     DECISION (record in Protocol 1): the .78 criterion is applied to I-CVI
     rounded to two decimals, because published tables report 7/9 = .7778 as
