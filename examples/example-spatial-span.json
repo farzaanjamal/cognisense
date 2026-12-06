@@ -2,13 +2,13 @@
   "browser_preview": true,
   "not_a_measurement": "Browser preview for expert review only. This is not the measurement instrument: browser timing differs from the Android app, and reaction times shown here are not measurements.",
   "disclaimer": "Cognisense is a research prototype that records performance on computerised cognitive tasks; it does not diagnose, detect or identify ADHD or any other condition, has not been validated for screening, and its output must not be used to make decisions about any individual child.",
-  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/141.0.0.0 Safari/537.36",
-  "started_utc": "2026-10-18T13:20:43.167Z",
-  "downloaded_utc": "2026-10-18T13:22:01.674Z",
-  "config_version": "0.3",
-  "config_sha256": "f1a78d3fd146a38214e4e4554806075dd364eb5299af508a6235f257ca4a6615",
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "started_utc": "2026-12-06T09:00:00.266Z",
+  "downloaded_utc": "2026-12-06T09:01:18.634Z",
+  "config_version": "0.3.1",
+  "config_sha256": "67bfe84fcbcfeb1412b75a68a07b3e46c7bd9afd7d960c302838736f2e967132",
   "strings_version": "0.2",
-  "session_seed": "-5355860405196208544",
+  "session_seed": "6748403384388842823",
   "runs": [
     {
       "part": "SPF",
@@ -35,7 +35,7 @@
           "outcome": "CORRECT",
           "rt_ms_not_a_measurement": null,
           "stimulus_frames": 84,
-          "displayed_stimulus_ms": 1699.9,
+          "displayed_stimulus_ms": 1700,
           "premature_responses": 0,
           "extra_responses": 0,
           "late_responses": 0,
@@ -49,8 +49,8 @@
             "sequence": "2-7",
             "expected": "2-7",
             "taps": "2-7",
-            "tap_latencies_ms": "518.700;917.400",
-            "first_tap_latency_ms": "518.700",
+            "tap_latencies_ms": "517.600;917.200",
+            "first_tap_latency_ms": "517.600",
             "readministered_after_interruption": "false"
           }
         },
@@ -69,7 +69,7 @@
           "outcome": "CORRECT",
           "rt_ms_not_a_measurement": null,
           "stimulus_frames": 84,
-          "displayed_stimulus_ms": 1700,
+          "displayed_stimulus_ms": 1700.1,
           "premature_responses": 0,
           "extra_responses": 0,
           "late_responses": 0,
@@ -83,8 +83,8 @@
             "sequence": "5-1",
             "expected": "5-1",
             "taps": "5-1",
-            "tap_latencies_ms": "518.900;918.800",
-            "first_tap_latency_ms": "518.900",
+            "tap_latencies_ms": "517.200;917.300",
+            "first_tap_latency_ms": "517.200",
             "readministered_after_interruption": "false"
           }
         }
@@ -116,7 +116,7 @@
           "outcome": "CORRECT",
           "rt_ms_not_a_measurement": null,
           "stimulus_frames": 84,
-          "displayed_stimulus_ms": 1699.9,
+          "displayed_stimulus_ms": 1700,
           "premature_responses": 0,
           "extra_responses": 0,
           "late_responses": 0,
@@ -130,8 +130,8 @@
             "sequence": "0-7",
             "expected": "0-7",
             "taps": "0-7",
-            "tap_latencies_ms": "517.200;917.200",
-            "first_tap_latency_ms": "517.200",
+            "tap_latencies_ms": "517.300;917.200",
+            "first_tap_latency_ms": "517.300",
             "readministered_after_interruption": "false"
           }
         },
@@ -164,8 +164,8 @@
             "sequence": "2-6",
             "expected": "2-6",
             "taps": "2-6",
-            "tap_latencies_ms": "517.500;917.500",
-            "first_tap_latency_ms": "517.500",
+            "tap_latencies_ms": "517.400;917.300",
+            "first_tap_latency_ms": "517.400",
             "readministered_after_interruption": "false"
           }
         },
@@ -198,7 +198,7 @@
             "sequence": "1-6-7",
             "expected": "1-6-7",
             "taps": "6-7-1",
-            "tap_latencies_ms": "517.300;917.200;1317.500",
+            "tap_latencies_ms": "517.300;917.300;1317.400",
             "first_tap_latency_ms": "517.300",
             "readministered_after_interruption": "false"
           }
@@ -232,7 +232,7 @@
             "sequence": "0-6-3",
             "expected": "0-6-3",
             "taps": "6-3-0",
-            "tap_latencies_ms": "517.200;917.400;1317.300",
+            "tap_latencies_ms": "517.200;917.300;1317.200",
             "first_tap_latency_ms": "517.200",
             "readministered_after_interruption": "false"
           }
@@ -261,7 +261,7 @@
           "unit": "span x total correct",
           "timing_class": "A",
           "n": 4,
-          "note": "Kessels et al. (2000) [VERIFY]"
+          "note": "Kessels et al. (2000)"
         },
         {
           "name": "trials_administered",
@@ -281,7 +281,7 @@
         },
         {
           "name": "median_first_tap_latency",
-          "value": 517.25,
+          "value": 517.3,
           "unit": "ms",
           "timing_class": "C",
           "n": 4,
@@ -344,8 +344,8 @@
             "sequence": "0-1",
             "expected": "1-0",
             "taps": "1-0",
-            "tap_latencies_ms": "517.300;917.400",
-            "first_tap_latency_ms": "517.300",
+            "tap_latencies_ms": "517.200;917.200",
+            "first_tap_latency_ms": "517.200",
             "readministered_after_interruption": "false"
           }
         },
@@ -378,8 +378,8 @@
             "sequence": "8-2",
             "expected": "2-8",
             "taps": "2-8",
-            "tap_latencies_ms": "517.400;917.300",
-            "first_tap_latency_ms": "517.400",
+            "tap_latencies_ms": "517.100;917.200",
+            "first_tap_latency_ms": "517.100",
             "readministered_after_interruption": "false"
           }
         }
@@ -411,7 +411,7 @@
           "outcome": "CORRECT",
           "rt_ms_not_a_measurement": null,
           "stimulus_frames": 84,
-          "displayed_stimulus_ms": 1699.9,
+          "displayed_stimulus_ms": 1700,
           "premature_responses": 0,
           "extra_responses": 0,
           "late_responses": 0,
@@ -425,8 +425,8 @@
             "sequence": "8-4",
             "expected": "4-8",
             "taps": "4-8",
-            "tap_latencies_ms": "517.200;917.300",
-            "first_tap_latency_ms": "517.200",
+            "tap_latencies_ms": "517.300;917.200",
+            "first_tap_latency_ms": "517.300",
             "readministered_after_interruption": "false"
           }
         },
@@ -445,7 +445,7 @@
           "outcome": "CORRECT",
           "rt_ms_not_a_measurement": null,
           "stimulus_frames": 84,
-          "displayed_stimulus_ms": 1700,
+          "displayed_stimulus_ms": 1699.9,
           "premature_responses": 0,
           "extra_responses": 0,
           "late_responses": 0,
@@ -459,8 +459,8 @@
             "sequence": "7-4",
             "expected": "4-7",
             "taps": "4-7",
-            "tap_latencies_ms": "517.600;917.600",
-            "first_tap_latency_ms": "517.600",
+            "tap_latencies_ms": "517.200;917.200",
+            "first_tap_latency_ms": "517.200",
             "readministered_after_interruption": "false"
           }
         },
@@ -479,7 +479,7 @@
           "outcome": "INCORRECT",
           "rt_ms_not_a_measurement": null,
           "stimulus_frames": 126,
-          "displayed_stimulus_ms": 2699.9,
+          "displayed_stimulus_ms": 2700,
           "premature_responses": 0,
           "extra_responses": 0,
           "late_responses": 0,
@@ -493,7 +493,7 @@
             "sequence": "2-4-7",
             "expected": "7-4-2",
             "taps": "4-2-7",
-            "tap_latencies_ms": "517.500;917.400;1317.300",
+            "tap_latencies_ms": "517.500;917.200;1317.400",
             "first_tap_latency_ms": "517.500",
             "readministered_after_interruption": "false"
           }
@@ -513,7 +513,7 @@
           "outcome": "INCORRECT",
           "rt_ms_not_a_measurement": null,
           "stimulus_frames": 126,
-          "displayed_stimulus_ms": 2700,
+          "displayed_stimulus_ms": 2699.8,
           "premature_responses": 0,
           "extra_responses": 0,
           "late_responses": 0,
@@ -527,8 +527,8 @@
             "sequence": "8-1-7",
             "expected": "7-1-8",
             "taps": "1-8-7",
-            "tap_latencies_ms": "517.400;917.400;1317.600",
-            "first_tap_latency_ms": "517.400",
+            "tap_latencies_ms": "517.500;917.400;1317.600",
+            "first_tap_latency_ms": "517.500",
             "readministered_after_interruption": "false"
           }
         }
@@ -556,7 +556,7 @@
           "unit": "span x total correct",
           "timing_class": "A",
           "n": 4,
-          "note": "Kessels et al. (2000) [VERIFY]"
+          "note": "Kessels et al. (2000)"
         },
         {
           "name": "trials_administered",
@@ -576,7 +576,7 @@
         },
         {
           "name": "median_first_tap_latency",
-          "value": 517.45,
+          "value": 517.4,
           "unit": "ms",
           "timing_class": "C",
           "n": 4,
